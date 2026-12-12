@@ -1,0 +1,12 @@
+body {
+    margin: 0;
+}
+
+html,
+body,
+#app {
+    width: 48px;
+    height: 70px;
+    overflow: hidden;
+    background: transparent;
+}

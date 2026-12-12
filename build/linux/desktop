@@ -1,0 +1,13 @@
+[Desktop Entry]
+Version=1.0
+Name=My Product
+Comment=A niko application
+# The Exec line includes %u to pass the URL to the application
+Exec=/usr/local/bin/niko %u
+Terminal=false
+Type=Application
+Icon=niko
+Categories=Utility;
+StartupWMClass=niko
+
+ 
